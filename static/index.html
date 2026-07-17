@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Text Toolkit</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Text Summarizer</h1>
+    <textarea id="input" placeholder="Paste your text here"></textarea>
+    <button id="btn">Summarize</button>
+    <div id="result"></div>
+  </div>
+
+  <div class="container">
+    <h1>Topic Q&A</h1>
+    <input type="text" id="topic" placeholder="Topic (ex. Education, Global Warming)">
+    <div id="chat"></div>
+    <div class="row">
+      <input type="text" id="question" placeholder="Ask a question">
+      <button id="askBtn">Ask</button>
+    </div>
+  </div>
+
+  <div class="container">
+    <h1>Smart Tagging</h1>
+    <textarea id="tagInput" placeholder="Paste a paragraph"></textarea>
+    <button id="tagBtn">Get Tags</button>
+    <div id="tagResult"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
